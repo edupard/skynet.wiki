@@ -1,21 +1,36 @@
 Data formats
-
+--TICKERS--
 Buckets: daily
 
 ticker.type.exchange.csv
 
-Date
 20190128, o,h,l,c,v,a_o,a_h,a_l,a_c,a_v,gv,gv_avg_ma_60
+--DAILY_PB--
 
 DataPoint
 o,h,l,c,v,a_o,a_h,a_l,a_c,a_v,gv,gv_avg_ma_60
 
+TickerGrossVolumeInfo
+gv_avg_60
+ticker
+
 DailyMktData
 y,m,d
 <ticker,DataPoint>
+mkt_gv
+mkt_gv_avg
+mkt_gv_avg_60
+[TickerGrossVolumeInfo]
+
+--MONTHLY_PB--
+
+Buckets: monthly_chunks
 
 MonthlyMktData
 y,m
 <d, DailyMtkData>
+
+Datastore:
+y,m,monthly_chunk_guid
 
 
