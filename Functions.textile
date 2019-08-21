@@ -1,23 +1,29 @@
-REST: Get all tickers
-Grab all tickers
-Write to skynet-1984-tickers/tickers.csv
+ENDPOINT: GetAllTickers
+
+* Grab all tickers
+* Write to skynet-1984-tickers/tickers.csv:
 ticker,type,exchange
 
-FUNC: Read skynet-1984-tickers/tickers.csv in memory
+FUNC: ReadTickers
 
-REST:
-Read all ticker
-Publish each ticker to "download" queue
+* Read skynet-1984-tickers/tickers.csv in memory
 
-HANDLER: download tickers data
+ENDPOINT: DownloadTickersDataTask
 
-read all tickers from "download" queue (prefetch size = 10)
-make a request for all data points
-store to ticker.type.exchange.csv
+* Read all tickers
+* Publish each ticker to "download" queue
 
-REST: publish all tickers to "cut" queue
+RMQ: DownloadTickersData
 
-HANDLER: create monthly chunks
+* read all tickers from "download" queue (prefetch size = 10)
+* make a request for all data points
+* store data to ticker.type.exchange.csv
+
+ENDPOINT: PrepareMonthlyChunksTask
+
+* publish all tickers to "cut" queue
+
+RMQ: PrepareMonthlyChunks
 
 Grab X tickers(prefetch size = 100) from "cut" queue
 For each m,y:
@@ -26,7 +32,7 @@ For each m,y:
  Store chunk in skynet-1984-monthly_chunks/guid
  Store datastore entry: m,y,guid
 
-REST: Aggregate monthly chunks
+ENDPOINT: AggregateMonthlyChunks
 
 For each m,y:
   Grab all monthly chunks from datastore
