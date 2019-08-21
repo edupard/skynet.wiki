@@ -1,26 +1,23 @@
-1. Grab all tickers and push write them to skynet-1984-tickers/tickers.csv
-
+REST: Get all tickers
+Grab all tickers
+Write to skynet-1984-tickers/tickers.csv
 ticker,type,exchange
 
-FUNC, REST
+FUNC: Read skynet-1984-tickers/tickers.csv in memory
 
-2. Read skynet-1984-tickers/tickers.csv in memory
+REST:
+Read all ticker
+Publish each ticker to "download" queue
 
-FUNC
+HANDLER: download tickers data
 
-3. Read all tickers and push them to "download" queue
+read all tickers from "download" queue (prefetch size = 10)
+make a request for all data points
+store to ticker.type.exchange.csv
 
-REST
+REST: publish all tickers to "cut" queue
 
-4. Read all tickers from "download" queue (prefetch size = 10) make a request for all data points, store to ticker.type.exchange.csv
-
-HANDLER
-
-5. Create monthly chunks
-
-Publish all tickers to "cut" queue
-
-REST
+HANDLER: create monthly chunks
 
 Grab X tickers(prefetch size = 100) from "cut" queue
 For each m,y:
@@ -29,9 +26,8 @@ For each m,y:
  Store chunk in skynet-1984-monthly_chunks/guid
  Store datastore entry: m,y,guid
 
-HANDLER
+REST: Aggregate monthly chunks
 
-6. Aggregate monthly chunks
 For each m,y:
   Grab all monthly chunks from datastore
   Merge them
@@ -39,11 +35,11 @@ For each m,y:
     Get DailyData
     Store skynet-1984-daily/yyyymmdd
 
-7. Calc mkt averages
+REST: grab, calc & store mkt metrics
 
 For each daily_chunk:
-grab mkt_gv_avg
-calc mkt_gv_avg_ma_60
+  grab mkt_gv_avg, mkt_gv
 
-Save mkt.csv
+calc mkt_gv_avg_ma_60
+save mkt.csv:
 date,mkt_gv,mkt_gv_avg,mkt_gv_avg_ma_60
