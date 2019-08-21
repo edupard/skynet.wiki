@@ -39,4 +39,11 @@ For each m,y:
     Get DailyData
     Store skynet-1984-daily/yyyymmdd
 
-7.
+7. Calc mkt averages
+
+For each daily_chunk:
+grab mkt_gv_avg
+calc mkt_gv_avg_ma_60
+
+Save mkt.csv
+date,mkt_gv,mkt_gv_avg,mkt_gv_avg_ma_60
