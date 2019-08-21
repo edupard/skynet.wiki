@@ -62,14 +62,23 @@ predictable_tickers
 REST: PrepareSamplesTask
 Publish X messages[count=100] to "sample" queue
 
-HANDLER:
+HANDLER: Make samples
+<pre><code>
 Load predictable tickers in memory
 Grab one message from "sample" queue
 Flip a coin
 Go into random date
 Pick random stock
 Get stock data
-Calc ln(ohlc(t),c(t-1)), ln(gv/gv_ma_60), ln(gv/gv_mkt_avg), ln(gv_mkt_avg/gv_mkt_avg_ma_60)
+Calc:
+Log rets: ln(ohlc(t),c(t-1))
+Ticker activity: ln(gv/gv_ma_60)
+Mkt activity: ln(gv_mkt_avg/gv_mkt_avg_ma_60)
+Ticker activity over mkt: ln(gv/gv_mkt_avg)
+Ream lambda 100
+Ream vol 100
+</code></pre>
+
 
 
 HANDLER
