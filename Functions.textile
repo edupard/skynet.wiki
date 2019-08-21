@@ -75,8 +75,8 @@ Log rets: ln(ohlc(t),c(t-1))
 Ticker activity: ln(gv/gv_ma_60)
 Mkt activity: ln(gv_mkt_avg/gv_mkt_avg_ma_60)
 Ticker activity over mkt: ln(gv/gv_mkt_avg)
-Ream lambda 100
-Ream vol 100
+Rema lambda 100
+Rema vol 100
 </code></pre>
 
 
