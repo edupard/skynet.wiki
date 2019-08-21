@@ -55,4 +55,17 @@ For each daily_chunk:
 calc mkt_gv_avg_ma_60
 save mkt.csv:
 date,mkt_gv,mkt_gv_avg,mkt_gv_avg_ma_60
+predictable_tickers
+<date,list[ticker]>
 </code></pre>
+
+REST: PrepareSamplesTask
+Publish X messages[count=100] to "sample" queue
+
+HANDLER:
+Grab one message from "sample" queue
+Flip a coin
+Go into the 
+
+
+HANDLER
