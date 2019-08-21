@@ -59,10 +59,10 @@ predictable_tickers
 <date,list[ticker]>
 </code></pre>
 
-REST: GenOneMlnSamplesTask
+REST: Gen100KSamplesTask
 Publish 1mln dummy messages to "creat_sample" queue
 
-HANDLER: Sampler
+HANDLER: SampleGenerator
 <pre><code>
 Load predictable tickers in memory
 Grab one message from "sample" queue
@@ -80,6 +80,9 @@ Rema vol 100
 Publish message to "sample" queue
 </code></pre>
 
-
-
-HANDLER
+HANDLER: BatchGenerator
+<pre><code>
+Listen "samples" queue(prefetch size = 100)
+Accumulate up to 1K samples
+Store batch
+</code></pre>
