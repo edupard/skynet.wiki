@@ -46,7 +46,7 @@ For each m,y:
 </code></pre>
 
 
-REST: grab, calc & store mkt metrics
+REST: StoreMktMetrics
 
 <pre><code>
 For each daily_chunk:
