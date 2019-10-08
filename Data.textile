@@ -1,27 +1,21 @@
 Daily
 
 ticker.csv
-date,o,h,l,c,v,a_o,a_h,a_l,a_c,a_v,div,split
+date,o,h,l,c,v,a_o,a_h,a_l,a_c,a_v,div,split,gv(calc when download)
 
-ticker.enriched.csv
-gv
-
-
-marker.csv
+mkt.csv
 gv,gv_med,gv_avg
-
-
 
 NN input
 ln(a_o(t)/a_c(t-1))
 ln(a_h(t)/a_c(t-1))
 ln(a_l(t)/a_c(t-1))
 ln(a_c(t)/a_c(t-1))
-gv/gv_ma_20 - 1 ; min, max, avg
+ln(gv(t)/gv(t-1))
 
 same for snp
 
-gv_ma_20/gv_mkt_ma_20
-
 Filters
+
+gv_ma_20 is in X centile of mkt
 
