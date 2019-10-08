@@ -17,7 +17,7 @@ ln(a_o(t)/a_c(t-1))
 ln(a_h(t)/a_c(t-1))
 ln(a_l(t)/a_c(t-1))
 ln(a_c(t)/a_c(t-1))
-gv/gv_ma_20 - 1
+gv/gv_ma_20 - 1 ; min, max, avg
 
 same for snp
 
