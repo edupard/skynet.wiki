@@ -1,36 +1,27 @@
-Data formats
---TICKERS--
-Buckets: daily
+Daily
 
-ticker.type.exchange.csv
+ticker.csv
+date,o,h,l,c,v,a_o,a_h,a_l,a_c,a_v,div,split
 
-20190128, o,h,l,c,v,a_o,a_h,a_l,a_c,a_v,gv,gv_avg_ma_60
---DAILY_PB--
+ticker.enriched.csv
+gv
 
-DataPoint
-o,h,l,c,v,a_o,a_h,a_l,a_c,a_v,gv,gv_avg_ma_60
 
-TickerGrossVolumeInfo
-gv_avg_60
-ticker
+marker.csv
+gv,gv_med,gv_avg
 
-DailyMktData
-y,m,d
-<ticker,DataPoint>
-mkt_gv
-mkt_gv_avg
-mkt_gv_avg_60
-[TickerGrossVolumeInfo]
 
---MONTHLY_PB--
 
-Buckets: monthly_chunks
+NN input
+ln(a_o(t)/a_c(t-1))
+ln(a_h(t)/a_c(t-1))
+ln(a_l(t)/a_c(t-1))
+ln(a_c(t)/a_c(t-1))
+gv/gv_ma_20 - 1
 
-MonthlyMktData
-y,m
-<d, DailyMtkData>
+same for snp
 
-Datastore:
-y,m,monthly_chunk_guid
+gv_ma_20/gv_mkt_ma_20
 
+Filters
 
