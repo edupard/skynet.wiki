@@ -7,4 +7,4 @@
 1. For all samples in a month
 1. Pick a stock randomly using X centile filter
 
-
+* Put sample record into DB: guid, bucket, date, stock
