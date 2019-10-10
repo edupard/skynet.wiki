@@ -3,12 +3,8 @@
 * Put sample record into DB: guid, bucket, date
 * Pick a stock randomly
 
-`
-For each month in history
+1. For each month in history
+1. For all samples in a month
+1. Pick a stock randomly using X centile filter
 
-  For all samples in a month
-
-    Pick a stock randomly using X centile filter
-
-`
 
