@@ -11,4 +11,12 @@
 
 * Put updated sample record into DB: guid, bucket, date, stock
 
-* Put samples to memory cache (Redis) by guid
+
+* Put samples to memory cache by guid
+`
+For each stock
+  Load stock data
+  Get all samples for a given stock
+  Create sample & push to Redis
+`
+1. 
