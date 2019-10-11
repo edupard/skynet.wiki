@@ -7,21 +7,21 @@
 
 ### Enrich sample with a random stock
 
-For each [month in history]/[samples in a month]
+For each **month in history : samples in a month**
 1. Pick a stock randomly using X centile filter
 1. Put updated sample record into DB: guid, bucket, date, stock
 
 
 ### Put samples to memory cache by guid
 
-1. For each stock
+For each **stock**
 1. Load stock data
 1. Get all samples for a given stock
 1. Create sample & push to Redis
 
 ### Create batches
 
-1. For each bucket
+For each **bucket**
 1. Get all samples
 1. Get data from Redis
 1. Create & store batch
