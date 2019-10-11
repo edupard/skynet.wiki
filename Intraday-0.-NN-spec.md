@@ -11,5 +11,10 @@ BS[1000] * N[100] * C
 
 ### Predictions
 
-lr_rema_0.75
+1. lr_rema_70_ann
+1. stddev_rema_70_ann
+1. lr_rema_82_ann
+1. stddev_rema_82_ann
+1. lr_rema_91_ann
+1. stddev_rema_91_ann
 
