@@ -1,7 +1,9 @@
 * Pick a date randomly: p(t) = tickers(t) / sum_over_history(tickers(h))
 * Pick a bucket randomly: p(b) = capacity(b) / sum_over_buckets(capacity(b))
 * Put sample record into DB: guid, bucket, date
-* Pick a stock randomly
+
+
+* Enrich sample with a random stock
 
 1. For each month in history
 1. For all samples in a month
