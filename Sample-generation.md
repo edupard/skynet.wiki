@@ -10,3 +10,5 @@
 1. Pick a stock randomly using X centile filter
 
 * Put updated sample record into DB: guid, bucket, date, stock
+
+* Put samples to memory cache (Redis) by guid
