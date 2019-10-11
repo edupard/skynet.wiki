@@ -1,7 +1,7 @@
 ### Generate sample records
 
 1. Pick a date randomly: p(t) = tickers(t) / sum_over_history(tickers(h))
-1. Pick a batch randomly: p(b) = capacity(b) / sum_over_buckets(capacity(b))
+1. Pick a batch randomly: p(b) = capacity(b) / sum_over_batches(capacity(b))
 1. Put sample record into DB: guid, bucket, date
 
 
