@@ -13,6 +13,7 @@
 
 
 * Put samples to memory cache by guid
+
 `
 For each stock
 
@@ -23,4 +24,6 @@ For each stock
   Create sample & push to Redis
 
 `
+
+
 1. 
