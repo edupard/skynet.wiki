@@ -10,4 +10,13 @@ BS[1000] * H[100] * C
 1. SNP X5
 1. Gv Rank / Num stocks
 
-Replace zero volume with 1, use the same closing price
+**Zero volume hint**: Replace zero volume with 1, use the same closing price
+
+### Predictions
+
+1. lr_rema_70
+1. lr_stddev_70
+1. lr_rema_82
+1. lr_stddev_82
+1. lr_rema_91
+1. lr_stddev_91
