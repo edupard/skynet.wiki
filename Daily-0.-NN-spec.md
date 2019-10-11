@@ -1,4 +1,6 @@
-BS[1000] * H[100] * C
+**Epoch:** E[6] batches
+
+**Input size:** BS[1000] * H[100] * C
 
 ### Network input
 
