@@ -32,4 +32,4 @@ For each **bucket**
 1. list of tickers
 1. active tickers on a given date
 1. stocks sorted by gv_rank on a given date
-1. Raw stock data by ticker
+1. Raw stock data by ticker: calc NN input on the fly
