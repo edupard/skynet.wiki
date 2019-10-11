@@ -25,3 +25,11 @@ For each **bucket**
 1. Get all samples
 1. Get data from Redis
 1. Create & store batch
+
+
+
+## Data requirements
+1. list of tickers
+1. active tickers on a given date
+1. stocks sorted by gv_rank on a given date
+1. Raw stock data by ticker
