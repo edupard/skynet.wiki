@@ -1,5 +1,5 @@
 * Pick a date randomly: p(t) = tickers(t) / sum_over_history(tickers(h))
-* Pick a bucket randomly: p(b) = capacity(b) / sum_over_buckets(capacity(b))
+* Pick a batch randomly: p(b) = capacity(b) / sum_over_buckets(capacity(b))
 * Put sample record into DB: guid, bucket, date
 
 
@@ -14,16 +14,14 @@
 
 * Put samples to memory cache by guid
 
-`
-For each stock
+1. For each stock
+1. Load stock data
+1. Get all samples for a given stock
+1. Create sample & push to Redis
 
-  Load stock data
+* Create batches
 
-  Get all samples for a given stock
-
-  Create sample & push to Redis
-
-`
-
-
-1. 
+1. For each bucket
+1. Get all samples
+1. Get data from Redis
+1. Store batch
