@@ -2,7 +2,7 @@
 
 **ticker.csv**
 
-* date-YYYYMMDD
+* date {YYYYMMDD}
 * o
 * h
 * l
