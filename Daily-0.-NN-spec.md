@@ -12,7 +12,6 @@ Epoch data size ~= 60MB
 1. ln(a_c(t)/a_c(t-1))
 1. ln(gv(t)/gv(t-1))
 1. SNP X5
-1. Gv Rank / Num stocks
 
 **Zero volume hint**: Replace zero volume with 1, use the same closing price
 
