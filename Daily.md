@@ -48,6 +48,25 @@
 
 [stddev ma youtube video](https://www.youtube.com/watch?v=ffDLG7Vt6JE)
 
+# Transpose data
+
+### Create chunks of data
+
+For each **200 stocks**
+1. Load raw data
+1. Prepare "partial" chunks by date & store in a bucket
+1. Stock chunk info in database: guid, y, m, d
+
+### Collect chunks
+
+For each **month**
+1. Get all chunks for a given month
+1. Merge chunks for each day in a month
+1. Calc # of tickers, sort tickers by GV & store sorted tickers
+1. Write complete chunk to bucket
+
+
+
 # Backtest
 
 ### Create data array
