@@ -29,7 +29,11 @@
 1. lr_a_l
 1. lr_a_c
 1. lr_gv
-1. SPY X5
+1. spy_lr_a_o
+1. spy_lr_a_h
+1. spy_lr_a_l
+1. spy_lr_a_c
+1. spy_lr_gv
 
 **Zero volume hint**: Replace zero volume with 1, use the same closing price
 
