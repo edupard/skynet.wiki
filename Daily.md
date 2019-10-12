@@ -2,21 +2,21 @@
 
 **ticker.csv**
 
-* date {YYYYMMDD}
-* o
-* h
-* l
-* c
-* v
-* a_o
-* a_h
-* a_l
-* a_c
-* a_v
-* div
-* split
-* gv
-* gv_ma_20
+1. date {YYYYMMDD}
+1. o
+1. h
+1. l
+1. c
+1. v
+1. a_o
+1. a_h
+1. a_l
+1. a_c
+1. a_v
+1. div
+1. split
+1. gv
+1. gv_ma_20
 
 # Preprocessed data
 
@@ -96,7 +96,7 @@ N tickers * M data points * C channels
 
 ticker->index map
 
-### Simulate
+### Portfolio simulation
 For each **day**
 1. Roll raw data
 1. Get day data
