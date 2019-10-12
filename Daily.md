@@ -46,7 +46,7 @@
 1. lr_rema_91
 1. lr_stddev_91
 
-[stddev ma](https://www.youtube.com/watch?v=ffDLG7Vt6JE)
+[stddev ma youtube video](https://www.youtube.com/watch?v=ffDLG7Vt6JE)
 
 # Backtest
 
