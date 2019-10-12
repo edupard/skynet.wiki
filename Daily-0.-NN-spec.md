@@ -20,6 +20,8 @@
 
 # Preprocessed data
 
+**ticker_preprocessed.csv**
+
 ### INPUT
 
 1. ln(a_o(t)/a_c(t-1))
