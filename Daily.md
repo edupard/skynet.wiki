@@ -1,4 +1,4 @@
-# Raw data
+# Raw data collection
 
 **ticker.csv**
 
