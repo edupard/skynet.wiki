@@ -2,6 +2,8 @@
 
 **Input size:** BS[1000] * H[100] * C
 
+Epoch data size ~= 60MB
+
 ### Network input
 
 1. ln(a_o(t)/a_c(t-1))
