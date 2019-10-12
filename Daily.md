@@ -1,4 +1,4 @@
-# Raw data collection
+# Raw data mining
 
 **ticker.csv**
 
@@ -18,7 +18,7 @@
 1. gv
 1. gv_ma_20
 
-# Preprocessed data
+# Data preprocessing
 
 **ticker_preprocessed.csv**
 
@@ -42,13 +42,25 @@
 1. lr_rema_91
 1. lr_stddev_91
 
-# NN spec
+# Backtest
 
-**Epoch:** E[6] batches
+### Create data array
 
-**Input size:** BS[1000] * H[100] * C
+N tickers * M data points * C channels
 
-Epoch data size ~= 60MB
+ticker->index map
+
+### Portfolio simulation
+For each **day**
+1. Roll raw data
+1. Get day data
+1. Fill data array
+1. Compute NN input
+1. Make predictions
+1. Make trading decisions
+1. Calc portfolio
+1. Calc NLV, free cash
+1. Plot results
 
 # Samples generation
 
@@ -80,30 +92,16 @@ For each **bucket**
 1. Get data from Redis
 1. Create & store batch
 
-
-
 ## Data requirements
 1. list of tickers
 1. active tickers on a given date
 1. stocks sorted by gv_rank on a given date
 1. Raw stock data by ticker: calc NN input on the fly
 
-# Backtest
+# NN spec
 
-### Create data array
+**Epoch:** E[6] batches
 
-N tickers * M data points * C channels
+**Input size:** BS[1000] * H[100] * C
 
-ticker->index map
-
-### Portfolio simulation
-For each **day**
-1. Roll raw data
-1. Get day data
-1. Fill data array
-1. Compute NN input
-1. Make predictions
-1. Make trading decisions
-1. Calc portfolio
-1. Calc NLV, free cash
-1. Plot results
+Epoch data size ~= 60MB
